@@ -1,4 +1,4 @@
-# 
+
 
 
 ## Edit content on the wp6_docs website
@@ -34,17 +34,19 @@ To update the website after you made changes to your local clone of the wp6_docs
       git commit -m "note on what you changed"
       git push origin master
    ```
-2. switch on your local clone to the new orphan branch called gh-pages
+2. On your local clone, first delete any branch called gh-pages. Then create a new orphan branch called gh-pages
 
     ```
+      git branch -d gh-pages
       git checkout --orphan gh-pages
     ```
-3. build the gitbook website into the directory '_book' (You need to have gitbook installed for that)
+3. update your gitbook installation and build the gitbook website into the directory '_book' (You need to have gitbook installed for that)
 
     ```
+      npm install gitbook -g
       gitbook build
     ```
-4. delete all files from the directory *except* the directory '_book'. Make sure that the hidden .gitignore file is deleted as well! (it won't be hidden in Windows systems anyway). Then move everything in the directory '_book' to the root directory of the repository (in other words: move it one level up). Delete the empty '_book' directory. You can do all that manually in the explorer window or by using a series of terminal commands (which depends on your operating system). On Linux it would be:
+4. delete all files from the directory *except* the directory '_book' and the hidden directory '.git' (never delete that!!!). Make sure that the hidden .gitignore file is deleted as well! (Careful in Windows: those files won't be hidden anyway). Then move everything in the directory '_book' to the root directory of the repository (in other words: move it one level up). Delete the empty '_book' directory. You can do all that manually in the explorer window or by using a series of terminal commands (which depends on your operating system). On Linux it would be:
 
     ```
     rm !(_book) -r .gitignore
@@ -70,5 +72,6 @@ To update the website after you made changes to your local clone of the wp6_docs
     git push origin gh-pages    
     ```
 
+All of that can be put in a batch file that is executed via a hook each time you do a commit. 
 
 [1]: https://help.github.com/articles/creating-project-pages-manually
