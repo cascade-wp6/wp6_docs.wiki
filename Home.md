@@ -1,6 +1,5 @@
 
 
-
 ## Edit content on the wp6_docs website
 
 If you are a member of the GitHub group *cascade-wp6*, you can simply use the Button **Edit and Contribute** on the website to modify the content of the currently opened chapter. You just need to be logged in with your GitHub account (given that you are a registered member of WP6 on GitHub).
@@ -24,7 +23,7 @@ Note that your edits will not show up immediately on the website. They need to b
 ## How to update the wp6_docs website
 The website is hosted via GitHub Pages. This free service is set up to host anything that is in a branch called `gh-pages` to the URL [http://cascade-wp6.github.io/wp6_docs](). <sup>[1]</sup>
 
-To update the website after you made changes to your local clone of the wp6_docs repository, you will have to proceed the following steps.
+To update the website after you made changes to your local clone of the wp6_docs repository, you will have to proceed the following steps (requirement: [gitbook](https://github.com/GitbookIO/gitbook) must be installed, which requires [node.js](http://nodejs.org/download/) for installation).
 
 1. make sure you have the most recent version of the wp6_docs repository,  Make sure there are no file conflicts. Then commit all your own edits
 
