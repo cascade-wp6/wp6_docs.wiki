@@ -37,11 +37,13 @@ At low cover, the mostly isolated plants suffer from grazing and will likely be 
 
 ## project details
 ### responsability:
-Florian Schneider and Sonia Kéfi (CNRS / University of Montpellier 2)
+[Florian Schneider](mailto://florian.schneider@univ-montp2.fr) and Sonia Kéfi (CNRS / University of Montpellier 2)
 
 ### status:
-Simulations and Analyses are done. Manuscript is in preparation and about to be submitted in September 2014.
+May 2015: Manuscript has been submitted to Theoretical Ecology
 
 ### presentations, publications and outreach:
 - Talk on CASCADE project meeting (March 2014 in Paphos, Cyprus) by Florian Schneider
-- NETLOGO implementations of the model on GitHub (open source)
+- [NETLOGO implementations of the model on GitHub](https://github.com/cascade-wp6/netlogo_models)
+- [public repository of `R` simulation code on Github](https://github.com/cascade-wp6/2015_schneider_kefi)
+
