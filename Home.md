@@ -1,76 +1,30 @@
+# The WP6 Wiki: Modelling on Catastrophic Shifts in Drylands
 
 
-## Edit content on the wp6_docs website
+This repository is hosting the documentation for the WP6 related work.
 
-If you are a member of the GitHub group *cascade-wp6*, you can simply use the Button **Edit and Contribute** on the website to modify the content of the currently opened chapter. You just need to be logged in with your GitHub account (given that you are a registered member of WP6 on GitHub).
+All content is released under a [Creative Commons licence](http://creativecommons.org/licenses/by/4.0/) and can be re-used and modified given that the original authors are acknowledged. 
 
-You can edit and add pages to the book by editing content of the repository. Two possibilities to do that: 
+### Contribute 
 
--  in the webbrowser via GitHub
-  Use the build in web-editor on GitHub that allows you to edit or add files on [the repository page](https://github.com/cascade-wp6/wp6_docs). To make a new file show up on the website, you will have to edit the SUMMARY.md file as well. 
+**Update 17.05.2015**: The wiki is now hosted directly on GitHub wikis. It uses a minimalist wiki engine, called Gollum, and can be edited in the browser directly *or* cloned to your computer to be edited and previewed there using any text-editor. 
 
-- On your computer with your favourite editor
+If you are a member of the GitHub group *cascade-wp6*, you can modify the content of any page within this wiki. You just need to be logged in with your GitHub account (given that you are a registered member of WP6 on GitHub). 
 
-  To do that, you have to  
-  1. clone the repository,
-  2. add a Markdown document and linking it in the SUMMARY.md file
-  3. push the repository back to GitHub 
+You can add pages by clicking the button `New Page` and give it a unique filename. Then add it to the Sidebar in an appropriate section using the internal link syntax:
 
-  Please make sure that you write valid Markdown, e.g. by using a Markdown editor with live preview such as [MarkdownPad2](), [RStudio](http://www.rstudio.com) or [GitBook editor](https://github.com/GitbookIO/editor). The latter also provides a preview of the website.
+    1. [[reference name| filename]]
 
-Note that your edits will not show up immediately on the website. They need to be built and uploaded manually (see below). 
+Please make sure that you write valid Markdown, e.g. by checking the preview or by using a Markdown editor with live preview such as [MarkdownPad2](), Atom, or [RStudio](www.rstudio.com). 
 
-## How to update the wp6_docs website
-The website is hosted via GitHub Pages. This free service is set up to host anything that is in a branch called `gh-pages` to the URL [http://cascade-wp6.github.io/wp6_docs](). <sup>[1]</sup>
+Images can only be uploaded by cloning the wiki to your computer (`git clone https://github.com/cascade-wp6/wp6_docs.wiki.git`): add and commit the files and push the changes back to Github. 
 
-To update the website after you made changes to your local clone of the wp6_docs repository, you will have to proceed the following steps (requirement: [gitbook](https://github.com/GitbookIO/gitbook) must be installed, which requires [node.js](http://nodejs.org/download/) for installation).
+### Authorship
 
-1. make sure you have the most recent version of the wp6_docs repository,  Make sure there are no file conflicts. Then commit all your own edits
+The text provided on these websites is collaborative work within the [CASCADE WP6 Team](introduction/team.md). Responsible lead author is [Florian D. Schneider](code@cascade-project.eu).
 
-   ```
-      git pull origin master 
-      git add .
-      git commit -m "note on what you changed"
-      git push origin master
-   ```
-2. On your local clone, first delete any branch called gh-pages. Then create a new orphan branch called gh-pages
+### License
 
-    ```
-      git branch -d gh-pages
-      git checkout --orphan gh-pages
-    ```
-3. update your gitbook installation and build the gitbook website into the directory '_book' (You need to have gitbook installed for that)
+<a rel="license" href="http://creativecommons.org/licenses/by-sa/4.0/"><img alt="Creative Commons License" style="border-width:0" src="http://i.creativecommons.org/l/by-sa/4.0/88x31.png" /></a><br /><span xmlns:dct="http://purl.org/dc/terms/" href="http://purl.org/dc/dcmitype/Text" property="dct:title" rel="dct:type">CASCADE WP 6 Documentation</span> is licensed under a <a rel="license" href="http://creativecommons.org/licenses/by-sa/4.0/">Creative Commons Attribution-ShareAlike 4.0 International License</a>.
 
-    ```
-      npm install gitbook -g
-      gitbook build
-    ```
-4. delete all files from the directory *except* the directory '_book' and the hidden directory '.git' (never delete that!!!). Make sure that the hidden .gitignore file is deleted as well! (Careful in Windows: those files won't be hidden anyway). Then move everything in the directory '_book' to the root directory of the repository (in other words: move it one level up). Delete the empty '_book' directory. You can do all that manually in the explorer window or by using a series of terminal commands (which depends on your operating system). On Linux it would be:
 
-    ```
-    rm !(_book) -r .gitignore
-    mv _book/* .
-    rm _book -r
-    ```
- 
-5. commit everything to the branch gh-pages, including the deletions. 
-
-    ``` 
-    git add . --all
-    git commit -m "updated website"
-    ``` 
-6. Delete the old branch gh-pages on GitHub, otherwise there will be conflicts. 
-
-    ```
-    git push origin --delete gh-pages
-    ```
-
-7. push the branch to GitHub
-
-    ```
-    git push origin gh-pages    
-    ```
-
-All of that can be put in a batch file that is executed via a hook each time you do a commit. 
-
-[1]: https://help.github.com/articles/creating-project-pages-manually
