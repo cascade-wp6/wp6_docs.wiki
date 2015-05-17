@@ -5,8 +5,8 @@
    3. [[Objectives of WP6|introduction/objectives.md]]
    4. [[Approaches|introduction\approach]]
    5. [[Team|introduction/people]]
-3. [[Events](events\README.html)
-   1. [[WP6 Montpellier 08-2014](events/wp6_montpellier_08-2014.md)
+3. [Events](events\README.html)
+   1. [WP6 Montpellier 08-2014](events/wp6_montpellier_08-2014.md)
 4. [[Projects](projects/overview.md)
    1. [[Spatial grazing pressure](projects/grazing.md)
    2. [[Livestock](projects/livestock.md)
