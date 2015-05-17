@@ -8,8 +8,8 @@ Leader of the Workpackage 6 is Sonia Kéfi, CNRS Montpellier.
 
 ### at CNRS Montpellier
 
-- Sonia Kéfi:  [e-mail]() | [website](https://sonia.kefi.fr) |  [github](https://github.com/skefi)
-- Florian D. Schneider:  [e-mail](florian.schneider@univ-montp2.fr) | [website](https:/fdschneider.github.io/) | [github](https://github.com/fdschneider)
+- Sonia Kéfi:  [e-mail](mailto://) | [website](https://sonia.kefi.fr) |  [github](https://github.com/skefi)
+- Florian D. Schneider:  [e-mail](mailto://florian.schneider@univ-montp2.fr) | [website](https:/fdschneider.github.io/) | [github](https://github.com/fdschneider)
 - Alain Danet
 
 *former members:*
@@ -18,10 +18,10 @@ Leader of the Workpackage 6 is Sonia Kéfi, CNRS Montpellier.
 
 ### at Utrecht University, NL
 
-- Max Rietkerk: <!--[e-mail](M.G.Rietkerk@uu.nl) | [Max Rietkerk](http://www.uu.nl/staff/MGRietkerk)-->
-- Mara Baudena:<!-- [e-mail](M.Baudena@uu.nl) | [website](http://www.uu.nl/staff/MBaudena/0)-->
-- Myrna de Hoop:<!-- [e-mail](M.deHoop@uu.nl) | [website](http://www.uu.nl/staff/MdeHoop/0)-->
-- Mart Verwijmeren:<!-- [e-mail](M.Verwijmeren@uu.nl) | [website](http://www.uu.nl/staff/MVerwijmeren)-->
+- Max Rietkerk: [Max Rietkerk](http://www.uu.nl/staff/MGRietkerk)
+- Mara Baudena: [website](http://www.uu.nl/staff/MBaudena/0)
+- Myrna de Hoop:  [website](http://www.uu.nl/staff/MdeHoop/0)
+- Mart Verwijmeren: [website](http://www.uu.nl/staff/MVerwijmeren)
 
 ### at Wageningen University, NL
 
@@ -33,14 +33,14 @@ Leader of the Workpackage 6 is Sonia Kéfi, CNRS Montpellier.
 ## Other Partners
 
 ### at Leeds University, UK
-- Luuk Fleskens: <!-- [website](http://www.see.leeds.ac.uk/people/l.fleskens) -->
+- Luuk Fleskens: [website](http://www.see.leeds.ac.uk/people/l.fleskens)
 
 ### Alicante, ESP
 - Susana Bautista
 
 ### CEAM Valencia / University of Barcelona, ESP
-- Ramon Vallejo <!-- [website](http://www.ub.edu/bioveg/fisioveg/eng/Ramon_Vallejo_Calzada.htm) -->
-- Alejandro Valdecantos <!-- [webstite]() -->
+- Ramon Vallejo [website](http://www.ub.edu/bioveg/fisioveg/eng/Ramon_Vallejo_Calzada.htm)
+- Alejandro Valdecantos 
 
 ### Bern, S
 - Gudrun Schwilch
