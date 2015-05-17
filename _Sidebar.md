@@ -1,8 +1,8 @@
 1. [[Introduction | README.md ]]
 2. [[About|introduction/intro.md]]
-   1. [[the CASCADE project|introduction/cascade.md]]
-   2. [[Catastrophic regime shifts|introduction//shifts]]
-   3. [[Objectives of WP6|introduction/objectives.md]]
+   1. [[the CASCADE project|introduction/cascade]]
+   2. [[Catastrophic regime shifts|introduction/shifts]]
+   3. [[Objectives of WP6|introduction/objectives]]
    4. [[Approaches|introduction//approach]]
    5. [[Team|introduction//people]]
 3. [Events](events/README.html)
