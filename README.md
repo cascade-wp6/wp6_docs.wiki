@@ -1,26 +1,22 @@
 CASCADE Workpackage 6 | Modelling
 =================================
-
 This repository is hosting the documentation for the WP6 related work.
 
-The loose collection of files, written in [Markdown](https://en.wikipedia.org/wiki/Markdown), is compiled to a website using [gitbook](http://www.gitbook.io/) hosted via [GitHub Pages](https://help.github.com/articles/what-are-github-pages) under a [Creative Commons licence](http://creativecommons.org/licenses/by-sa/4.0/).
-
-[https://cascade-wp6.github.io/wp6_docs/](https://cascade-wp6.github.io/wp6_docs/)
-
+All content is released under a [Creative Commons licence](http://creativecommons.org/licenses/by/4.0/) and can be re-used and modified given that the original authors are acknowledged. 
 
 ### Contribute 
 
-If you are a member of the GitHub group *cascade-wp6*, you can simply use the Button **Edit and Contribute** to modify the content of any chapter. You just need to be logged in with your GitHub account (given that you are a registered member of WP6 on GitHub). 
+**Update 17.05.2015**: The wiki is now hosted directly on GitHub wikis. It uses a minimalist wiki engine, called Gollum, and can be edited in the browser directly *or* cloned to your computer to be edited and previewed there using any text-editor. 
 
-You can add pages to the book by
+If you are a member of the GitHub group *cascade-wp6*, you can modify the content of any page within this wiki. You just need to be logged in with your GitHub account (given that you are a registered member of WP6 on GitHub). 
 
-1. cloning the repository,
-2. adding a Markdown document and linking it in the SUMMARY.md file
-3. pushing the repository to GitHub 
+You can add pages by clicking the button `New Page` and give it a unique filename. Then add it to the Sidebar in an appropriate section using the internal link syntax:
 
-Please make sure that you write valid Markdown, e.g. by using a Markdown editor with live preview such as [MarkdownPad2](), [RStudio](www.rstudio.com) or [GitBook editor](https://github.com/GitbookIO/editor). The latter also provides a preview of the website.
+    1. [[reference name| filename]]
 
-The pages will not rebuild automatically. This will be done manually by Flo Schneider. [Read more about that here](https://github.com/cascade-wp6/wp6_docs/wiki)
+Please make sure that you write valid Markdown, e.g. by checking the preview or by using a Markdown editor with live preview such as [MarkdownPad2](), Atom, or [RStudio](www.rstudio.com). 
+
+Images can only be uploaded by cloning the wiki to your computer (`git clone https://github.com/cascade-wp6/wp6_docs.wiki.git`): add and commit the files and push the changes back to Github. 
 
 ### Authorship
 
