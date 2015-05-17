@@ -11,11 +11,11 @@ Such **associational resistance** is widely acknowledged in vegetation ecology b
 We investigate how the assumption of spatially heterogeneous pressure alters the bistability properties and the response of spatial indicators of catastrophic shifts.
 
 
-![](fig2_a.jpg)
+![](projects/fig2_a.jpg)
 
 <figcaption style = "font-size: 90%; padding: 0 40px"> Distribution of plants dying due to grazing (red) at high vegetation cover (left) and low cover (right). Traditional models assume equal risk for all plants.  </figcaption>
 
-![](fig2_c.jpg)
+![](projects/fig2_c.jpg)
 
 <figcaption style = "font-size: 90%; padding: 0 40px"> Our models assumes that plants that grow associated protect each other from grazing, whereas plants growing isolated suffer most. </figcaption>
 
