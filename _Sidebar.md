@@ -6,7 +6,7 @@
    4. [[Approaches|approach]]
    5. [[Team|people]]
 3. [[Events|events]]
-   1. [WP6 Montpellier 08-2014|wp6_montpellier_08-2014]]
+   1. [[WP6 Montpellier 08-2014|wp6_montpellier_08-2014]]
 4. [[Projects|projects]]
    1. [[Spatial grazing pressure|grazing]]
    2. [[Livestock|livestock]]
