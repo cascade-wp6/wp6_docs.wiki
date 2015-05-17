@@ -1,11 +1,11 @@
 1. [[Introduction | README.md ]]
 2. [[About|introduction/intro.md]]
    1. [[the CASCADE project|introduction/cascade.md]]
-   2. [[Catastrophic regime shifts|introduction/shifts.html]]
+   2. [[Catastrophic regime shifts|introduction\shifts]]
    3. [[Objectives of WP6|introduction/objectives.md]]
-   4. [[Approaches|introduction/approach]]
+   4. [[Approaches|introduction\approach]]
    5. [[Team|introduction/people]]
-3. [[Events](events/README.html)
+3. [[Events](events\README.html)
    1. [[WP6 Montpellier 08-2014](events/wp6_montpellier_08-2014.md)
 4. [[Projects](projects/overview.md)
    1. [[Spatial grazing pressure](projects/grazing.md)
