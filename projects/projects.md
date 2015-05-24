@@ -1,8 +1,10 @@
 # Projects
 
-The work in CASCADE workpackage 6 is in progress. No projects were finalized yet with a publication in a peer-reviewed journal. Here is an overview of the intended publications and the approaches they are using.
+The work in CASCADE workpackage 6 is in progress. No projects were finalized yet with a publication in a peer-reviewed journal. Here is an overview of the ongoing projects and the approaches they are using.
 
-## Work in progress
+
+![models and concepts](models/modeloverview.png)
+
 
 ### Spatially explicit grazing and spatial vegetation structure
 
