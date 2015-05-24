@@ -5,26 +5,73 @@ The work in CASCADE workpackage 6 is in progress. No projects were finalized yet
 
 ![models and concepts](models/modeloverview.png)
 
+*The models developed within Workpackage 6 and their functional and spatial complexity (functional complexity increasing from left to right, spatial complexity increasing from top to bottom). Color displays the type of stress addressed by the model.*
 
-### Spatially explicit grazing and spatial vegetation structure
+The modeling projects that are mainly developed within CASCADE with particular focus on the project tasks are described in the following pages. A cellular automata model on 'local facilitation' that was published by Sonia Kéfi et al (2007, Theoretical Population Biology) served as the starting point for development in several sub-projects of the workpackage.
 
-The state of the art in spatial modelling of vegetation structure reduces plant mortality due to grazing to a constant parameter. This means, all plants have the same risk of being grazed, regardless of their local neighborhood conditions or the total density of plants in the landscape.
+### Associational protection: spatially explicit pressure and spatial  structure
 
-This project incorporates a spatially explicit definition of grazing risk into an cellular automaton to add a second spatial component besides the local facilitation.
+- type of model: cellular automata
+- features of model: spatial patterns and indicators, single vegetation type
+- type of pressure: grazing, aridity
+- developed by: Florian Schneider & Sonia Kéfi (CNRS Montpellier)
+- project status: in review
+   - [x] paper submitted
+   - [ ] paper published
+   - [x] model code published (in R and Netlogo)
+   - [x] model code documentation available
 
-### Fire succession
+### Fire succession model
+
+- type of model: ordinary differential equations
+- features of model: multiple functional species, succession in time
+- type of pressure: fire
+- developed by: Mara Baudena (University Utrecht)
+- project status: in preparation for submission
+   - [ ] paper submitted
+   - [ ] paper published
+   - [ ] model code published
 
 
 ### Nursing in arid environments: positive spatial feed-backs on plant establishment
 
+- type of model: cellular automata
+- features of model: spatial patterns and indicators, multiple species, competition
+- type of pressure: grazing, aridity
+- developed by: Alain Danet & Sonia Kéfi (CNRS Montpellier)
+- project status: under development
 
 
-## Further intended projects
+### Modeling livestock resilience and spatial feedbacks
 
-### Modelling spatial explicit livestock effects
+- type of model: ordinary differential equations
+- features of model: model simplification of cellular automata (mean field and pair-approximation), translates to livestock rates
+- type of pressure: grazing and aridity
+- developed by: Florian Schneider & Sonia Kéfi (CNRS Montpellier)
+- project status: under development
 
-### Social-ecological dynamics of livestock grazing
+### fire frequency and management model
 
+- type of model: cellular automata
+- features of model: multiple functional species
+- type of pressure: fire
+- developed by: Ana Vasquez (University Utrecht & University of Aveiro)
+- project status: under development
 
+### hydro-ecological feedbacks
 
-## Finished projects
+- type of model: cellular automata
+- features of model:  vegetation connectivity and water runoff, single vegetation type
+- type of pressure: aridity
+- developed by: Angeles Garcia Mayor (Wageningen University)
+- project status:
+   - [x] paper published
+   - [ ] model code published
+
+### Grazing protection effects on plant establishment
+
+- type of model: ordinary differential equations
+- features of model: multiple functional species, relates to field experiment
+- type of pressure: grazing and aridity
+- developed by: Mart Verwijmeren (University Utrecht)
+- project status: under development
