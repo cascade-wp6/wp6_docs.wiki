@@ -42,14 +42,6 @@ The modeling projects that are mainly developed within CASCADE with particular f
 - project status: under development
 
 
-### Modeling livestock resilience and spatial feedbacks
-
-- type of model: ordinary differential equations
-- features of model: model simplification of cellular automata (mean field and pair-approximation), translates to livestock rates
-- type of pressure: grazing and aridity
-- developed by: Florian Schneider & Sonia Kéfi (CNRS Montpellier)
-- project status: under development
-
 ### fire frequency and management model
 
 - type of model: cellular automata
@@ -75,3 +67,23 @@ The modeling projects that are mainly developed within CASCADE with particular f
 - type of pressure: grazing and aridity
 - developed by: Mart Verwijmeren (University Utrecht)
 - project status: under development
+
+
+### Modeling livestock resilience and spatial feedbacks
+
+(not on figure)
+
+- type of model: ordinary differential equations
+- features of model: model simplification of cellular automata (mean field and pair-approximation), translates to livestock rates
+- type of pressure: grazing and aridity
+- developed by: Florian Schneider & Sonia Kéfi (CNRS Montpellier)
+- project status: under development
+
+### [[Socio-economic model|socioeconomic]]
+
+(not on figure)
+
+- type of model:
+- features of model:
+- developed by: Luuk Fleskens (University Wageningen)
+- project status: intended
