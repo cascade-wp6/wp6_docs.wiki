@@ -9,7 +9,7 @@ The work in CASCADE workpackage 6 is in progress. No projects were finalized yet
 
 The modeling projects that are mainly developed within CASCADE with particular focus on the project tasks are described in the following pages. A cellular automata model on 'local facilitation' that was published by Sonia Kéfi et al (2007, Theoretical Population Biology) served as the starting point for development in several sub-projects of the workpackage.
 
-### Associational protection: spatially explicit pressure and spatial  structure
+### [[Associational protection: spatially explicit pressure and spatial  structure| grazing]]
 
 - type of model: cellular automata
 - features of model: spatial patterns and indicators, single vegetation type
@@ -21,7 +21,7 @@ The modeling projects that are mainly developed within CASCADE with particular f
    - [x] model code published (in R and Netlogo)
    - [x] model code documentation available
 
-### Fire succession model
+### [[Fire succession model|fire]]
 
 - type of model: ordinary differential equations
 - features of model: multiple functional species, succession in time
@@ -33,7 +33,7 @@ The modeling projects that are mainly developed within CASCADE with particular f
    - [ ] model code published
 
 
-### Nursing in arid environments: positive spatial feed-backs on plant establishment
+### [[Nursing in arid environments: positive spatial feed-backs on plant establishment|functional]]
 
 - type of model: cellular automata
 - features of model: spatial patterns and indicators, multiple species, competition
@@ -42,7 +42,7 @@ The modeling projects that are mainly developed within CASCADE with particular f
 - project status: under development
 
 
-### fire frequency and management model
+### [[Fire effects through litter deposition mechanisms|firemanage]]
 
 - type of model: cellular automata
 - features of model: multiple functional species
@@ -50,7 +50,7 @@ The modeling projects that are mainly developed within CASCADE with particular f
 - developed by: Ana Vasquez (University Utrecht & University of Aveiro)
 - project status: under development
 
-### hydro-ecological feedbacks
+### [[hydro-ecological feedbacks|soil]]
 
 - type of model: cellular automata
 - features of model:  vegetation connectivity and water runoff, single vegetation type
@@ -60,7 +60,7 @@ The modeling projects that are mainly developed within CASCADE with particular f
    - [x] paper published
    - [ ] model code published
 
-### Grazing protection effects on plant establishment
+### [[Grazing protection effects on plant establishment|nursing]]
 
 - type of model: ordinary differential equations
 - features of model: multiple functional species, relates to field experiment
@@ -69,7 +69,7 @@ The modeling projects that are mainly developed within CASCADE with particular f
 - project status: under development
 
 
-### Modeling livestock resilience and spatial feedbacks
+### [[modeling livestock resilience and spatial feedbacks|livestock]]
 
 (not on figure)
 
