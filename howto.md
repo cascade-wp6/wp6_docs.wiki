@@ -41,6 +41,16 @@ If you edit an existing page, please **do not change the filename** indicated in
 
 One of the advantages of a wiki are cross references between the pages. Please **create cross-references** using the internal link syntax `[[ link text | pagename ]]`
 
+## Math equations
+
+If you would like to add math equations to your model equations this is possible using LaTeX syntax. Inline variables or short equations can be set using single dollar signs `$\alpha$`, and block equations are marked by double dollar signs
+
+```
+$$ f(x) = \alpha x ^{2 \vareps } \frac{a}{1+K} $$
+```
+
+You can check your equations in LaTeX before copying it into the wiki, because the equations will not display properly on the GitHub.com website. In the future this wiki might be transferred into a pdf document or hosted on a webserver that is able to render those Math equations. 
+
 ## Download the files
 
 It is more flexible to modify the wiki on your own computer, because you are able to
