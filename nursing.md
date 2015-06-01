@@ -1,11 +1,11 @@
-# Grazing and Competition
+# Grazing protection
 
 ## project details
 
-- type of model: cellular automata
+- type of model: ordinary differential equations
 - features of model: 
 - type of pressure: grazing and aridity
-- developed by: Alain Danet (CNRS Montpellier)
+- developed by: Mart Verwijmeren (Utrecht University)
 - project status: under development
 
 ## project outline
