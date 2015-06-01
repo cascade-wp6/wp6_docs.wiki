@@ -4,7 +4,7 @@
 - type of model: cellular automata
 - features of model: multiple functional species
 - type of pressure: fire
-- developed by: Ana Vasquez (University Utrecht & University of Aveiro)
+- developed by: Ana Vasques (University of Aveiro & Utrecht University)
 - project status: under development
 
 
