@@ -33,11 +33,13 @@ The markdown syntax is a very simple style of writing text files that can be int
 
 ## Wiki structure and navigation
 
-If registered to Github, you can add and edit pages of the wiki. Please make sure you use valid Markdown by checking the page preview. 
+If registered to Github, you can add and edit pages of the wiki. Please make sure you **use valid Markdown** by checking the page preview. 
 
-If you create a new page, use a short but descriptive and unique filename without spaces. Also make sure it is linked to in the `_Sidebar.md` file, which is used to create the wiki table of contents. This is simply a numbered list of internal links. 
+If you create a new page, use a short but **descriptive and unique filename** without spaces. Also make sure it is linked to in the `_Sidebar.md` file, which is used to create the wiki table of contents. This is simply a numbered list of internal links. 
 
-One of the advantages of a wiki are cross references between the pages. Please create them using the internal link syntax `[[ link text | pagename ]]`
+If you edit an existing page, please **do not change the filename** indicated in the first row of the editor view, since this will break internal links that are existing to this page, unless you take care for fixing all the links yourself. 
+
+One of the advantages of a wiki are cross references between the pages. Please **create cross-references** using the internal link syntax `[[ link text | pagename ]]`
 
 ## Download the files
 
