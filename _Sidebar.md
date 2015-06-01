@@ -1,4 +1,4 @@
-[[Home| Home]]
+[[Home| Home]] | [[Instructions| howto]]
 
 1. [[About|intro]]
    1. [[the CASCADE project|cascade]]
