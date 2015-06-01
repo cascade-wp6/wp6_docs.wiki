@@ -21,10 +21,10 @@ The modeling projects that are mainly developed within CASCADE with particular f
    - [x] model code published (in R and Netlogo)
    - [x] model code documentation available
 
-### [[Fire succession model|fire]]
+### [[Fire and succession in Mediterranean forests|fire]]
 
 - type of model: ordinary differential equations
-- features of model: multiple functional species, succession in time
+- features of model: deterministic ecological succession, stochastic fire disturbances, multiple functional species
 - type of pressure: fire
 - developed by: Mara Baudena (University Utrecht)
 - project status: in preparation for submission
