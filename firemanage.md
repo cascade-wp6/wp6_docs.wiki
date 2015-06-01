@@ -1,5 +1,5 @@
-
-# How do the interactions between fire regime and pre-fire pine structure determine potential shifts in  plant community composition?
+# Fire effects through litter deposition mechanisms
+How do the interactions between fire regime and pre-fire pine structure determine potential shifts in  plant community composition?
 
 - type of model: cellular automata
 - features of model: multiple functional species
