@@ -1,9 +1,9 @@
-# Fire succession model
+# Fire and succession in Mediterranean forests
 
 ## project details
 
 - type of model: ordinary differential equations
-- features of model: multiple functional species, succession in time
+- features of model: deterministic ecological succession, stochastic fire disturbances, multiple functional species
 - type of pressure: fire
 - developed by: Mara Baudena (University Utrecht)
 - project status: in preparation for submission
@@ -14,7 +14,7 @@
 
 ## project outline
 
-*add short description of the model!*
+
 
 ### In which way does your model help us to improve our understanding of the mechanisms and processes that cause sudden shifts in dryland ecosystems?
 
