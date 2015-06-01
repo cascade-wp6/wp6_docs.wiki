@@ -1,7 +1,6 @@
 
 # How do the interactions between fire regime and pre-fire pine structure determine potential shifts in  plant community composition?
 
-
 - type of model: cellular automata
 - features of model: multiple functional species
 - type of pressure: fire
@@ -11,8 +10,15 @@
 
 ## project outline
 
+The intensity and recurrence of anthropogenic activities experienced dramatic changes in the past decades, resulting on the one hand in marginal land abandonment and, on the other hand, on intensive reforestation using pine plantations.
+In Portugal, frequent fires and land use are favoring the occurrence of fire-prone shrublands over cork or pine forests. In the case of pine systems, the occurrence of a fire in a young pine forest can cause the local extinction of pine trees by limiting the availability of their seeds.
+Litter deposition is expected to play a key role in seeds retention and recruitment through mechanisms such as: 
+the reduction of predation or improvement of moisture conditions in the case of oak and 
+the reduction of germination in the case of seeders.
+We aim at understanding the risk of the system to be converted into a high flammable shrubland following different fire regimes in sites where seeder shrubs have a single or combined regeneration strategy. Litter has a key role in secondary succession as a result of fires with contrasting severities.
+To address these questions, we developed a spatial-explicit mathematical model that simulates simultaneously the population dynamics of three plant functional types that are representative of the main species present in the understory of pine stands, using litter as a key element to determine plant colonization.
 
-*add short description of the model!*
+
 
 ### In which way does your model help us to improve our understanding of the mechanisms and processes that cause sudden shifts in dryland ecosystems?
 
